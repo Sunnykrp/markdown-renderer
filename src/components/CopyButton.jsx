@@ -24,7 +24,7 @@ export function CopyButton({ markdown, disabled }) {
         type="button"
         onClick={handleCopy}
         disabled={disabled}
-        className="inline-flex items-center gap-1.5 rounded-md bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white
+        className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white
           transition-colors hover:bg-indigo-500 disabled:cursor-not-allowed disabled:bg-slate-300
           dark:disabled:bg-slate-700"
       >

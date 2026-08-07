@@ -2,7 +2,7 @@
 
 A browser-only GitHub-Flavored Markdown renderer built for the BiopharmIQ / Amp Virtual Staffing frontend take-home assignment. Upload a `.md` file, get a polished, accurate preview, and copy it as rich HTML, plain text, or (where the browser supports it) the original markdown — all in a single click.
 
-**Live app:** _add Vercel URL here after deploy_
+**Live app:** https://markdown-renderer-khaki.vercel.app/
 **Assignment brief:** `Frontend_Developer_Assignment.pdf` / `open_test_case.md`
 
 ## Setup

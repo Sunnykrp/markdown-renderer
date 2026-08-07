@@ -25,7 +25,7 @@ export class ErrorBoundary extends Component {
               this.setState({ error: null });
               this.props.onReset?.();
             }}
-            className="mt-3 rounded-md border border-red-300 px-3 py-1.5 font-medium hover:bg-red-100 dark:border-red-800 dark:hover:bg-red-900/40"
+            className="mt-3 cursor-pointer rounded-md border border-red-300 px-3 py-1.5 font-medium hover:bg-red-100 dark:border-red-800 dark:hover:bg-red-900/40"
           >
             Dismiss
           </button>

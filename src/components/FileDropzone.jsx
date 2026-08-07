@@ -66,7 +66,7 @@ export function FileDropzone({ onFile, onLoadSample }) {
           e.stopPropagation();
           onLoadSample();
         }}
-        className="mt-5 rounded-md border border-slate-300 px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+        className="mt-5 cursor-pointer rounded-md border border-slate-300 px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
       >
         Load sample document
       </button>
