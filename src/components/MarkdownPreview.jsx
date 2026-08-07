@@ -9,6 +9,11 @@ const components = {
     </a>
   ),
   input: ({ node, ...rest }) => <input disabled {...rest} />,
+  table: ({ children, node, ...rest }) => (
+    <div className="overflow-x-auto">
+      <table {...rest}>{children}</table>
+    </div>
+  ),
 };
 
 export function MarkdownPreview({ markdown }) {
